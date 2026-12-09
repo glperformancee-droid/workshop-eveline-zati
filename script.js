@@ -1,7 +1,7 @@
 /* =========================================================
    LINK DE INSCRIÇÃO — troque aqui e todos os botões mudam.
    ========================================================= */
-const LINK_INSCRICAO = "#";
+const LINK_INSCRICAO = "https://chat.whatsapp.com/DMgoVEI4xfc9PntJh9Azhw";
 
 /* Data do workshop: 15/12/2026 às 19h (Brasília, UTC-3) */
 const DATA_WORKSHOP = new Date("2026-12-15T19:00:00-03:00");
