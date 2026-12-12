@@ -13,6 +13,10 @@ const DATA_WORKSHOP = new Date("2026-12-15T19:00:00-03:00");
   document.querySelectorAll(".js-cta").forEach((a) => {
     a.href = LINK_INSCRICAO;
     if (/^https?:/.test(LINK_INSCRICAO)) { a.target = "_blank"; a.rel = "noopener"; }
+    // Meta Pixel: clique para entrar no grupo do WhatsApp
+    a.addEventListener("click", () => {
+      if (typeof fbq === "function") fbq("track", "Lead", { content_name: "Grupo WhatsApp - Workshop 3 Pilares" });
+    });
   });
 
   requestAnimationFrame(() => document.body.classList.add("loaded"));
